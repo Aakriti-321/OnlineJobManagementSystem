@@ -1,0 +1,298 @@
+/* =========================================
+   POST JOB PAGE
+========================================= */
+
+.postJobForm {
+  width: 100%;
+  max-width: 1100px;
+  margin: 25px auto 40px;
+  padding: 35px 40px;
+
+  background: #ffffff;
+  border: 1px solid #e5eaf1;
+  border-radius: 14px;
+  box-shadow: 0 5px 22px rgba(15, 23, 42, 0.05);
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 28px;
+}
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.companySection .sectionHeader {
+  margin-bottom: 25px;
+}
+
+.companySection .sectionHeader h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 8px;
+}
+
+.companySection .sectionHeader p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   FORM GROUPS
+========================================= */
+
+.postJobForm .formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.postJobForm .formGroup label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* =========================================
+   INPUT FIELDS
+========================================= */
+
+.postJobForm .formGroup input,
+.postJobForm .formGroup textarea {
+  width: 100%;
+  padding: 12px 14px;
+
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+  background: #ffffff;
+
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 14px;
+
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.postJobForm .formGroup input {
+  height: 46px;
+}
+
+.postJobForm .formGroup textarea {
+  min-height: 115px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.postJobForm .formGroup input::placeholder,
+.postJobForm .formGroup textarea::placeholder {
+  color: #a0aabb;
+}
+
+.postJobForm .formGroup input:focus,
+.postJobForm .formGroup textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.11);
+}
+
+/* =========================================
+   CUSTOM DROPDOWNS
+========================================= */
+
+.postJobForm .formGroup select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  width: 100%;
+  height: 46px;
+  padding: 0 42px 0 14px;
+
+  background-color: #ffffff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
+
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+
+  color: #334155;
+  font-family: inherit;
+  font-size: 14px;
+
+  cursor: pointer;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.postJobForm .formGroup select:hover {
+  border-color: #93b4f8;
+  background-color: #fafcff;
+}
+
+.postJobForm .formGroup select:focus {
+  border-color: #2563eb;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.11);
+}
+
+.postJobForm .formGroup select option {
+  padding: 12px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+}
+
+/* =========================================
+   FULL WIDTH TEXTAREAS
+========================================= */
+
+.postJobForm .formGroup:has(textarea) {
+  grid-column: 1 / -1;
+}
+
+/* =========================================
+   FORM ACTION BUTTONS
+========================================= */
+
+.postJobForm .formActions {
+  grid-column: 1 / -1;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding-top: 22px;
+  margin-top: 5px;
+  border-top: 1px solid #edf0f5;
+}
+
+.postJobForm .primaryButton,
+.postJobForm .secondaryButton {
+  min-height: 45px;
+  padding: 0 23px;
+
+  border-radius: 8px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Post / Update Button */
+
+.postJobForm .primaryButton {
+  background: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+}
+
+.postJobForm .primaryButton:hover:not(:disabled) {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+  transform: translateY(-1px);
+}
+
+/* Cancel Button */
+
+.postJobForm .secondaryButton {
+  background: #ffffff;
+  color: #475569;
+  border: 1px solid #dbe2ea;
+}
+
+.postJobForm .secondaryButton:hover:not(:disabled) {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.postJobForm button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.companySection .dashboardError {
+  max-width: 1100px;
+  margin: 0 auto 18px;
+  padding: 13px 16px;
+
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background: #fef2f2;
+
+  color: #b91c1c;
+  font-size: 14px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  .postJobForm {
+    grid-template-columns: 1fr;
+    padding: 25px 22px;
+    gap: 20px;
+  }
+
+  .postJobForm .formGroup:has(textarea),
+  .postJobForm .formActions {
+    grid-column: 1;
+  }
+
+  .companySection .sectionHeader h2 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 480px) {
+  .postJobForm {
+    padding: 20px 15px;
+    margin-top: 15px;
+  }
+
+  .postJobForm .formActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .postJobForm .primaryButton,
+  .postJobForm .secondaryButton {
+    width: 100%;
+  }
+}
+/* Toast notifications */
+.Toastify__toast {
+    font-family: 'Times New Roman', Georgia, serif;
+    font-size: 15px;
+    border-radius: 8px;
+}
+
+.Toastify__toast--success {
+    background-color: #198754;
+}
+
+.Toastify__toast--error {
+    background-color: #dc3545;
+}
+
+.Toastify__toast-body {
+    font-size: 15px;
+}

@@ -1,0 +1,435 @@
+
+/* =========================================
+   COMPANY NAVBAR
+   Premium Ivory + Navy + Teal Theme
+========================================= */
+
+.companyHeader {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.companyNav {
+    width: 100%;
+    background: #fffefa;
+    border-bottom: 1px solid #e9e7df;
+    box-shadow: 0 5px 24px rgba(29, 45, 57, 0.055);
+}
+
+.companyNavContainer {
+    max-width: 1600px;
+    min-height: 86px;
+    margin: 0 auto;
+    padding: 0 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* LOGO */
+
+.companyLogoContainer {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: transform 0.25s ease;
+}
+
+.companyLogoContainer:hover {
+    transform: translateY(-2px);
+}
+
+.companyLogo {
+    width: 49px;
+    height: 49px;
+    object-fit: contain;
+    border-radius: 13px;
+    padding: 3px;
+    background: #f1f4ee;
+}
+
+.companyLogoText {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.companyBrandName {
+    color: #203b40;
+    font-size: 18px;
+    font-weight: 750;
+    letter-spacing: -0.55px;
+    white-space: nowrap;
+}
+
+.companyBrandSubtitle {
+    color: #82918a;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* NAVIGATION */
+
+.companyNavLinks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 6px;
+
+    background: #f5f5ef;
+    border: 1px solid #eeeee5;
+    border-radius: 15px;
+}
+
+.companyNavButton {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 12px 15px;
+    border: 1px solid transparent;
+    border-radius: 11px;
+
+    background: transparent;
+    color: #71817e;
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 12.5px;
+    font-weight: 650;
+    white-space: nowrap;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.companyNavButton svg {
+    color: #82918c;
+    transition: all 0.25s ease;
+}
+
+.companyNavButton:hover {
+    color: #176b61;
+    background: #eaf2ed;
+    transform: translateY(-2px);
+}
+
+.companyNavButton:hover svg {
+    color: #176b61;
+    transform: scale(1.08);
+}
+
+.companyNavButton.active {
+    color: #ffffff;
+    background: #244e4a;
+    border-color: #244e4a;
+    box-shadow: 0 4px 12px rgba(36, 78, 74, 0.19);
+    font-weight: 700;
+}
+
+.companyNavButton.active svg {
+    color: #d4eee2;
+}
+
+/* PROFILE */
+
+.companyProfileWrapper {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.companyProfileButton {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 7px 12px 7px 7px;
+    border: 1px solid #e8e9df;
+    border-radius: 14px;
+
+    background: #ffffff;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.companyProfileButton:hover,
+.companyProfileButton[aria-expanded="true"] {
+    background: #f3f7f1;
+    border-color: #b9d2c5;
+    box-shadow: 0 4px 13px rgba(36, 78, 74, 0.07);
+}
+
+.companyAvatar {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+    background: #e6f0e9;
+    color: #285c50;
+}
+
+.companyAvatar.large {
+    width: 46px;
+    height: 46px;
+}
+
+.companyUserInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    max-width: 145px;
+}
+
+.companyUserName {
+    color: #29443e;
+    font-size: 12.5px;
+    font-weight: 750;
+    max-width: 145px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.companyUserEmail {
+    color: #89968e;
+    font-size: 10.5px;
+    max-width: 145px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.companyProfileArrow {
+    color: #81928a;
+    transition: transform 0.25s ease;
+}
+
+.companyProfileArrow.open {
+    transform: rotate(180deg);
+}
+
+/* DROPDOWN */
+
+.companyProfileDropdown {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+
+    width: 275px;
+    padding: 11px;
+
+    background: #fffefa;
+    border: 1px solid #e9e9df;
+    border-radius: 16px;
+
+    box-shadow: 0 15px 45px rgba(31, 54, 47, 0.14);
+    z-index: 102;
+
+    animation: companyDropdownShow 0.22s ease;
+}
+
+@keyframes companyDropdownShow {
+    from {
+        opacity: 0;
+        transform: translateY(-9px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.companyDropdownHeader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 9px;
+}
+
+.companyDropdownUserText {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.companyDropdownUserText strong {
+    color: #29443e;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.companyDropdownUserText span {
+    color: #89968e;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.companyDropdownDivider {
+    height: 1px;
+    background: #edeee6;
+    margin: 5px 0 8px;
+}
+
+.companyDropdownItem {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+
+    background: transparent;
+    color: #526d64;
+
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 650;
+    text-align: left;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.companyDropdownItem svg {
+    color: #81978b;
+}
+
+.companyDropdownItem:hover {
+    background: #edf4ee;
+    color: #245d50;
+    padding-left: 16px;
+}
+
+.companyDropdownItem:hover svg {
+    color: #245d50;
+}
+
+/* LOGOUT */
+
+.companyDropdownItem.companyLogoutItem {
+    color: #c25a58;
+}
+
+.companyDropdownItem.companyLogoutItem svg {
+    color: #c25a58;
+}
+
+.companyDropdownItem.companyLogoutItem:hover {
+    background: #fff0ed;
+    color: #ad4140;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1250px) {
+    .companyNavContainer {
+        padding: 0 22px;
+        gap: 14px;
+    }
+
+    .companyNavButton {
+        padding: 11px 10px;
+        gap: 6px;
+        font-size: 11.5px;
+    }
+
+    .companyBrandName {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .companyNavContainer {
+        flex-wrap: wrap;
+        padding: 13px 20px;
+        gap: 13px;
+    }
+
+    .companyNavLinks {
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+        overflow-x: auto;
+    }
+
+    .companyProfileWrapper {
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 550px) {
+    .companyNavContainer {
+        padding: 12px 13px;
+        gap: 10px;
+    }
+
+    .companyLogo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .companyBrandName {
+        font-size: 14px;
+    }
+
+    .companyBrandSubtitle {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .companyUserInfo {
+        display: none;
+    }
+
+    .companyProfileButton {
+        padding: 5px;
+    }
+
+    .companyNavLinks {
+        gap: 4px;
+        border-radius: 12px;
+    }
+
+    .companyNavButton {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .companyProfileDropdown {
+        width: 255px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .companyHeader *,
+    .companyHeader *::before,
+    .companyHeader *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

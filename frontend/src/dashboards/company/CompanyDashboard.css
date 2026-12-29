@@ -1,0 +1,556 @@
+
+/* =====================================
+   GLOBAL STYLES
+===================================== */
+
+.portalDashboard,
+.portalDashboard *,
+.portalDashboard *::before,
+.portalDashboard *::after {
+  box-sizing: border-box;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+.portalDashboard {
+  min-height: 100vh;
+  width: 100%;
+  background: #f5f6fa;
+  color: #1f2937;
+}
+
+/* =====================================
+   MAIN DASHBOARD CONTENT
+===================================== */
+
+.portalMain {
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  padding: 35px 30px 60px;
+}
+
+.portalHeading {
+  margin-bottom: 30px;
+}
+
+.portalHeading h1 {
+  margin: 8px 0;
+  font-size: 32px;
+  color: #1f2937;
+}
+
+.portalHeading p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 17px;
+}
+
+/* =====================================
+   DASHBOARD STATISTICS
+===================================== */
+
+.dashboardStatGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.dashboardStat {
+  min-height: 125px;
+  padding: 23px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.035);
+  transition: 0.2s ease;
+}
+
+.dashboardStat:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.07);
+}
+
+.statIcon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.dashboardStat.blue .statIcon {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.dashboardStat.green .statIcon {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.dashboardStat.purple .statIcon {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.dashboardStat.orange .statIcon {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+.statInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.statInfo span {
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.statInfo strong {
+  color: #111827;
+  font-size: 27px;
+}
+
+/* =====================================
+   CONTENT SECTIONS
+===================================== */
+
+.companySection {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 13px;
+  padding: 26px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.035);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.sectionHeader h2 {
+  margin: 0 0 6px;
+  font-size: 23px;
+  color: #1f2937;
+}
+
+.sectionHeader p {
+  margin: 0;
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+/* =====================================
+   JOB CARDS
+===================================== */
+
+.companyJobList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.companyJobCard {
+  padding: 19px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+  transition: 0.2s ease;
+}
+
+.companyJobCard:hover {
+  border-color: #c7d2fe;
+  background: #fafaff;
+}
+
+.jobCardInfo {
+  min-width: 0;
+}
+
+.jobCardInfo h3 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  color: #1f2937;
+}
+
+.jobCardInfo p {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 6px 0;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.jobStatus {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 14px;
+  white-space: nowrap;
+  text-transform: capitalize;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.primaryButton {
+  border: 1px solid #4338ca;
+  background: #4338ca;
+  color: white;
+}
+
+.primaryButton:hover {
+  background: #3730a3;
+}
+
+.primaryButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondaryButton {
+  border: 1px solid #d1d5db;
+  background: white;
+  color: #374151;
+}
+
+.secondaryButton:hover {
+  background: #f3f4f6;
+}
+
+/* =====================================
+   POST JOB FORM
+===================================== */
+
+.companyJobForm {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  max-width: 950px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.formGroup label {
+  color: #374151;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.formGroup input,
+.formGroup textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+  color: #1f2937;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.formGroup input {
+  min-height: 45px;
+}
+
+.formGroup textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.formRow {
+  display: flex;
+  gap: 20px;
+}
+
+.publishButton {
+  align-self: flex-start;
+  margin-top: 5px;
+}
+
+/* =====================================
+   APPLICANT ACTIONS
+===================================== */
+
+.applicantCard {
+  align-items: center;
+}
+
+.applicantActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.applicantActions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 13px;
+  border-radius: 7px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.shortlistButton {
+  border: 1px solid #a7f3d0;
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.shortlistButton:hover {
+  background: #d1fae5;
+}
+
+.rejectButton {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.rejectButton:hover {
+  background: #fee2e2;
+}
+
+.applicantActions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   COMPANY PROFILE
+===================================== */
+
+.companyProfileCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  max-width: 800px;
+  padding: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.profileIcon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2ff;
+  color: #4338ca;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.profileDetails {
+  flex: 1;
+}
+
+.profileDetails h3 {
+  margin: 0 0 5px;
+  font-size: 23px;
+}
+
+.profileDetails > span {
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+.profileInfoRow {
+  display: flex;
+  gap: 20px;
+  padding: 13px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 16px;
+}
+
+.profileInfoRow:first-of-type {
+  margin-top: 18px;
+}
+
+.profileInfoRow strong {
+  width: 100px;
+  color: #374151;
+  flex-shrink: 0;
+}
+
+.profileInfoRow span {
+  color: #6b7280;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   EMPTY STATE
+===================================== */
+
+.emptyState {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #9ca3af;
+  gap: 10px;
+  padding: 25px;
+}
+
+.emptyState h3 {
+  margin: 5px 0 0;
+  color: #374151;
+  font-size: 20px;
+}
+
+.emptyState p {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+/* =====================================
+   ERROR AND LOADING
+===================================== */
+
+.dashboardError {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 17px;
+  margin-bottom: 22px;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 16px;
+}
+
+.dashboardError button {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: #b91c1c;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.dashboardLoading {
+  padding: 50px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 18px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1150px) {
+  .dashboardStatGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .portalMain {
+    padding: 25px 15px 40px;
+  }
+
+  .dashboardStatGrid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .companySection {
+    padding: 18px;
+  }
+
+  .sectionHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .formRow {
+    flex-direction: column;
+  }
+
+  .companyJobCard,
+  .applicantCard {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .applicantActions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .companyProfileCard {
+    flex-direction: column;
+  }
+
+  .profileInfoRow {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .profileInfoRow strong {
+    width: auto;
+  }
+
+  .portalHeading h1 {
+    font-size: 26px;
+  }
+}
