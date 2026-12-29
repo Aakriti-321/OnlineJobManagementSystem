@@ -3,6 +3,7 @@ import multer from "multer";
 import path from "path";
 import fs from "fs";
 
+// Upload folders
 const logoFolder = path.resolve("uploads", "company-logos");
 const resumeFolder = path.resolve("uploads", "resumes");
 
@@ -10,57 +11,80 @@ const resumeFolder = path.resolve("uploads", "resumes");
 fs.mkdirSync(logoFolder, { recursive: true });
 fs.mkdirSync(resumeFolder, { recursive: true });
 
-const storage = multer.diskStorage({
+// Generate unique filenames
+const generateFilename = (file) => {
+    const ext = path.extname(file.originalname).toLowerCase();
+
+    return `${Date.now()}-${Math.round(Math.random() * 1e9)}${ext}`;
+};
+
+// Company logo storage
+const logoStorage = multer.diskStorage({
     destination: (req, file, cb) => {
-        if (file.fieldname === "logo") {
-            cb(null, logoFolder);
-        } else if (file.fieldname === "resume") {
-            cb(null, resumeFolder);
-        } else {
-            cb(new Error("Invalid file field"), null);
-        }
+        cb(null, logoFolder);
     },
 
     filename: (req, file, cb) => {
-        const ext = path.extname(file.originalname).toLowerCase();
-
-        const uniqueName =
-            `${Date.now()}-${Math.round(Math.random() * 1e9)}${ext}`;
-
-        cb(null, uniqueName);
+        cb(null, generateFilename(file));
     }
 });
 
-const fileFilter = (req, file, cb) => {
+// Resume storage
+const resumeStorage = multer.diskStorage({
+    destination: (req, file, cb) => {
+        cb(null, resumeFolder);
+    },
+
+    filename: (req, file, cb) => {
+        cb(null, generateFilename(file));
+    }
+});
+
+// Validate company logo
+const logoFileFilter = (req, file, cb) => {
     const ext = path.extname(file.originalname).toLowerCase();
 
-    if (file.fieldname === "logo") {
-        const allowedLogos = [".jpg", ".jpeg", ".png", ".webp"];
+    const allowedLogos = [".jpg", ".jpeg", ".png", ".webp"];
 
-        if (allowedLogos.includes(ext)) {
-            return cb(null, true);
-        }
-
-        return cb(new Error("Logo must be JPG, JPEG, PNG, or WEBP"));
+    if (
+        !["logo", "companyLogo"].includes(file.fieldname) ||
+        !allowedLogos.includes(ext)
+    ) {
+        return cb(
+            new Error("Logo must be JPG, JPEG, PNG, or WEBP")
+        );
     }
 
-    if (file.fieldname === "resume") {
-        const allowedResumes = [".pdf", ".doc", ".docx"];
-
-        if (allowedResumes.includes(ext)) {
-            return cb(null, true);
-        }
-
-        return cb(new Error("Resume must be PDF, DOC, or DOCX"));
-    }
-
-    return cb(new Error("Invalid file field"));
+    cb(null, true);
 };
 
+// Validate resume
+const resumeFileFilter = (req, file, cb) => {
+    const ext = path.extname(file.originalname).toLowerCase();
+
+    if (file.fieldname !== "resume" || ext !== ".pdf") {
+        return cb(new Error("Resume must be a PDF file."));
+    }
+
+    cb(null, true);
+};
+
+// Company logo upload: 5 MB maximum
 export const upload = multer({
-    storage,
+    storage: logoStorage,
     limits: {
-        fileSize: 5 * 1024 * 1024
+        fileSize: 5 * 1024 * 1024,
+        files: 1
     },
-    fileFilter
+    fileFilter: logoFileFilter
+});
+
+// Resume upload: 2 MB maximum
+export const resumeUpload = multer({
+    storage: resumeStorage,
+    limits: {
+        fileSize: 2 * 1024 * 1024,
+        files: 1
+    },
+    fileFilter: resumeFileFilter
 });

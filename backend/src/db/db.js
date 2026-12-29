@@ -1,25 +1,17 @@
-
 import dotenv from "dotenv";
-dotenv.config();
+import { fileURLToPath } from "node:url";
+import pg from "pg";
 
-import pkg from "pg";
-const { Pool } = pkg;
+// Resolve the backend configuration independently of the launch directory.
+dotenv.config({ path: fileURLToPath(new URL("../../.env", import.meta.url)), quiet: true });
 
-const pool = new Pool({
+const pool = new pg.Pool({
     user: process.env.DB_USER,
     host: process.env.DB_HOST,
     database: process.env.DB_DATABASE,
     port: process.env.DB_PORT,
     password: process.env.DB_PASSWORD,
+    connectionTimeoutMillis: 8000
 });
-
-pool.connect()
-    .then((client) => {
-        console.log("Database connected successfully!!");
-        client.release();
-    })
-    .catch((err) => {
-        console.error("Database connection failed:", err.message);
-    });
 
 export default pool;
