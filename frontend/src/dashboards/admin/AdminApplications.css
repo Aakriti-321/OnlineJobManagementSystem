@@ -1,0 +1,11 @@
+.adminApplicationsPage { min-height: 100vh; background: #f4f7fb; color: #26364b; font-family: 'Segoe UI', Arial, sans-serif; }
+.adminApplicationsMain { max-width: 1250px; margin: auto; padding: 32px 22px; }
+.adminApplicationsMain h1 { margin: 0 0 8px; color: #24354b; font-size: 32px; }
+.adminApplicationsMain > p { color: #607088; margin-bottom: 20px; }
+.adminApplicationsSearch { display: flex; align-items: center; gap: 10px; max-width: 470px; padding: 0 14px; margin: 20px 0; border: 1px solid #dbe4ef; border-radius: 10px; background: white; color: #647b96; }
+.adminApplicationsSearch input { flex: 1; min-width: 0; height: 44px; border: 0; outline: none; font: inherit; }
+.adminApplicationsTable { overflow-x: auto; border: 1px solid #dfe7f1; border-radius: 14px; background: white; }
+.adminApplicationsTable table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; }
+.adminApplicationsTable th, .adminApplicationsTable td { padding: 14px 16px; border-bottom: 1px solid #e7edf5; white-space: nowrap; }
+.adminApplicationsTable th { background: #edf3fa; color: #455d79; }
+.adminApplicationsTable td span { padding: 5px 9px; border-radius: 20px; background: #eaf1fc; color: #365b91; text-transform: capitalize; }

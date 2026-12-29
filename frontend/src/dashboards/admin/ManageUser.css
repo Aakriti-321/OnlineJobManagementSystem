@@ -1,0 +1,102 @@
+.manageUsersPage { min-height: 100vh; background: #f7f8fc; color: #1e293b; font-family: georgia, "Times New Roman", serif; }
+.manageUsersPage button, .manageUsersPage input { font-family: inherit; }
+.manageUsersMain { max-width: 1400px; width: 100%; margin: auto; padding: 35px 45px 60px; box-sizing: border-box; }
+
+/* Heading and statistics */
+.manageUsersHeading { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 30px; }
+.manageUsersHeading h1 { margin: 0 0 9px; color: #172554; font-size: 27px; }
+.manageUsersSubtitle { margin: 0; color: #8490a3; font-size: 14px; line-height: 1.6; }
+.manageUsersStats { display: flex; align-items: center; gap: 18px; width: fit-content; min-width: 270px; padding: 22px 25px; margin-bottom: 30px; background: #fff; border: 1px solid #e8edf5; border-radius: 11px; }
+.manageUsersStatIcon { width: 50px; height: 50px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; border-radius: 10px; background: #eff6ff; color: #2563eb; }
+.manageUsersStats p { margin: 0 0 10px; color: #8792a5; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; }
+.manageUsersStats h2 { margin: 0; color: #172554; font-size: 29px; }
+
+/* Search */
+.manageUsersToolbar { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-bottom: 20px; }
+.manageUsersSearch { display: flex; align-items: center; gap: 11px; width: 390px; max-width: 100%; height: 45px; padding: 0 14px; background: #fff; border: 1px solid #e2e8f0; border-radius: 7px; color: #94a3b8; box-sizing: border-box; }
+.manageUsersSearch:focus-within { border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08); }
+.manageUsersSearch input { flex: 1; min-width: 0; border: none; outline: none; background: transparent; color: #334155; font-size: 13px; }
+.manageUsersSearch button { display: flex; border: none; background: transparent; color: #64748b; cursor: pointer; }
+.manageUsersCount { color: #8490a3; font-size: 13px; }
+
+/* Table */
+.manageUsersTableCard { width: 100%; background: #fff; border: 1px solid #e9edf3; border-radius: 11px; overflow: hidden; }
+.manageUsersTableScroll { width: 100%; overflow-x: auto; }
+.manageUsersTable { width: 100%; min-width: 800px; border-collapse: collapse; text-align: left; }
+.manageUsersTable thead { background: #f8fafc; }
+.manageUsersTable th { padding: 17px 20px; color: #64748b; font-size: 11px; text-transform: uppercase; letter-spacing: 0.6px; border-bottom: 1px solid #edf0f5; }
+.manageUsersTable td { padding: 17px 20px; border-bottom: 1px solid #f1f5f9; color: #475569; font-size: 13px; }
+.manageUsersTable tbody tr:last-child td { border-bottom: none; }
+.manageUsersTable tbody tr:hover { background: #f8fafc; }
+.manageUserIdentity { display: flex; align-items: center; gap: 12px; }
+.manageUserAvatar, .manageUserLargeAvatar { display: flex; align-items: center; justify-content: center; flex-shrink: 0; background: #eff6ff; color: #2563eb; font-weight: 700; border-radius: 9px; }
+.manageUserAvatar { width: 42px; height: 42px; font-size: 15px; }
+.manageUserIdentity strong { display: block; color: #172554; font-size: 13px; }
+.manageUserIdentity small { display: block; margin-top: 5px; color: #94a3b8; font-size: 11px; }
+.manageResumeButton, .manageModalResume { display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 9px 12px; background: #eff6ff; border: 1px solid #dbeafe; border-radius: 7px; color: #2563eb; font-size: 11px; font-weight: 600; cursor: pointer; }
+.manageNoResume { color: #a0a8b7; font-size: 12px; }
+.manageUserActions { display: flex; align-items: center; gap: 9px; }
+.manageViewButton, .manageDeleteButton { width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 7px; cursor: pointer; }
+.manageViewButton { background: #eff6ff; border: 1px solid #dbeafe; color: #2563eb; }
+.manageDeleteButton { background: #fff4f4; border: 1px solid #ffe0e0; color: #dc2626; }
+.manageResumeButton:hover, .manageModalResume:hover, .manageViewButton:hover { background: #dbeafe; }
+.manageDeleteButton:hover, .manageModalDelete:hover { background: #fee2e2; }
+
+/* Loading, empty, error */
+.manageUsersMessage { min-height: 250px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; padding: 30px; color: #94a3b8; text-align: center; }
+.manageUsersMessage h3 { margin: 5px 0 0; color: #334155; font-size: 17px; }
+.manageUsersMessage p { margin: 0; font-size: 13px; }
+.manageError { color: #dc2626; }
+.manageError button { margin-top: 8px; padding: 10px 17px; border: none; border-radius: 7px; background: #2563eb; color: #fff; cursor: pointer; }
+.manageSpinner { animation: manageSpin 1s linear infinite; }
+@keyframes manageSpin { to { transform: rotate(360deg); } }
+
+/* Pagination */
+.manageUsersPagination { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 17px 20px; border-top: 1px solid #edf0f5; color: #8490a3; font-size: 12px; }
+.manageUsersPagination > div { display: flex; gap: 9px; }
+.manageUsersPagination button { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 9px 13px; background: #fff; border: 1px solid #e2e8f0; border-radius: 7px; color: #475569; font-size: 12px; cursor: pointer; }
+.manageUsersPagination button:hover:not(:disabled) { color: #2563eb; border-color: #2563eb; }
+.manageUsersPagination button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* Modals */
+.manageModalOverlay { position: fixed; inset: 0; z-index: 1000; display: flex; justify-content: center; align-items: center; padding: 20px; background: rgba(15, 23, 42, 0.62); backdrop-filter: blur(3px); }
+.manageUserModal, .manageDeleteModal { width: 100%; max-width: 470px; max-height: 92vh; overflow-y: auto; background: #fff; border-radius: 13px; box-shadow: 0 24px 70px rgba(0, 0, 0, 0.2); }
+.manageModalHeader { display: flex; align-items: flex-start; justify-content: space-between; padding: 23px 25px; border-bottom: 1px solid #edf0f5; }
+.manageModalHeader h2 { margin: 0; color: #172554; font-size: 20px; }
+.manageModalHeader p { margin: 7px 0 0; color: #94a3b8; font-size: 12px; }
+.manageModalClose { width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; background: #f1f5f9; border: none; border-radius: 7px; color: #64748b; cursor: pointer; }
+.manageModalClose:hover { background: #fee2e2; color: #dc2626; }
+.manageUserProfile { display: flex; flex-direction: column; align-items: center; padding: 25px 20px 20px; }
+.manageUserLargeAvatar { width: 70px; height: 70px; margin-bottom: 13px; font-size: 25px; }
+.manageUserProfile h3 { margin: 0; color: #172554; font-size: 19px; }
+.manageUserProfile span { margin-top: 8px; padding: 6px 13px; background: #eff6ff; border-radius: 20px; color: #2563eb; font-size: 11px; font-weight: 600; }
+.manageUserDetailList { padding: 5px 25px 20px; }
+.manageUserDetailList > div { display: flex; align-items: center; gap: 13px; padding: 14px 0; border-bottom: 1px solid #f1f5f9; color: #64748b; }
+.manageUserDetailList section { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.manageUserDetailList small { color: #94a3b8; font-size: 11px; }
+.manageUserDetailList strong { color: #334155; font-size: 13px; overflow-wrap: anywhere; }
+.manageModalDelete { display: flex; align-items: center; justify-content: center; gap: 8px; width: calc(100% - 50px); margin: 0 25px 24px; padding: 12px; background: #fff4f4; border: 1px solid #ffe0e0; border-radius: 7px; color: #dc2626; font-weight: 600; cursor: pointer; }
+.manageDeleteModal { max-width: 410px; padding: 30px; text-align: center; }
+.manageDeleteIcon { width: 58px; height: 58px; display: flex; align-items: center; justify-content: center; margin: 0 auto 17px; background: #fff1f1; border-radius: 12px; color: #dc2626; }
+.manageDeleteModal h2 { margin: 0; color: #172554; font-size: 21px; }
+.manageDeleteModal p { margin: 12px 0 24px; color: #8490a3; font-size: 13px; line-height: 1.7; }
+.manageDeleteActions { display: flex; justify-content: center; gap: 11px; }
+.manageDeleteActions button { display: flex; align-items: center; gap: 7px; padding: 11px 17px; border-radius: 7px; font-size: 12px; font-weight: 600; cursor: pointer; }
+.manageCancelDelete { background: #fff; border: 1px solid #dbe3ee; color: #475569; }
+.manageConfirmDelete { background: #dc2626; border: 1px solid #dc2626; color: #fff; }
+.manageDeleteActions button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+@media (max-width: 1100px) { .manageUsersMain { padding: 30px 25px 50px; } }
+@media (max-width: 760px) {
+    .manageUsersMain { padding: 25px 18px; }
+    .manageUsersToolbar { align-items: flex-start; flex-direction: column; }
+    .manageUsersSearch { width: 100%; }
+}
+@media (max-width: 550px) {
+    .manageUsersMain { padding: 22px 14px 35px; }
+    .manageUsersHeading h1 { font-size: 24px; }
+    .manageUsersStats { width: 100%; box-sizing: border-box; }
+    .manageUsersPagination { align-items: flex-start; flex-direction: column; }
+    .manageUsersPagination > div, .manageUsersPagination button { flex: 1; width: 100%; }
+    .manageDeleteModal { padding: 23px 18px; }
+}

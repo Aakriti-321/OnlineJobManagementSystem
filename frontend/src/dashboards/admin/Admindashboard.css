@@ -1,0 +1,1004 @@
+/* =========================================
+   ADMIN DASHBOARD
+   Ivory + Sage Green Theme
+========================================= */
+
+.portalDashboard {
+    min-height: 100vh;
+    background: #f7f8f4;
+    color: #263b35;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.portalMain {
+    max-width: 1400px;
+    width: 100%;
+    margin: auto;
+    padding: 35px 45px 60px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 1100px) {
+    .portalMain {
+        padding: 30px 25px;
+    }
+}
+
+@media (max-width: 760px) {
+    .portalMain {
+        padding: 25px 18px;
+    }
+}
+
+/* =========================================
+   HORIZONTAL NAVBAR
+========================================= */
+
+.companyHeader {
+    width: 100%;
+    background: #fffefa;
+    border-bottom: 1px solid #e9e7df;
+    box-shadow: 0 5px 24px rgba(29, 45, 57, 0.055);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.companyNavContainer {
+    max-width: 1400px;
+    min-height: 76px;
+    margin: auto;
+    padding: 0 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    box-sizing: border-box;
+}
+
+.companyLogoContainer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.companyLogo {
+    width: 43px;
+    height: 43px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.companyLogoText {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.companyBrandName {
+    font-size: 15px;
+    font-weight: 700;
+    color: #203b40;
+}
+
+.companyBrandSubtitle {
+    font-size: 11px;
+    color: #82918a;
+}
+
+.companyNavLinks {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.companyNavButton {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 17px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #71817e;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.companyNavButton:hover {
+    background: transparent;
+    color: #176b61;
+}
+
+.companyNavButton.active {
+    background: transparent;
+    color: #176b61;
+    font-weight: 700;
+}
+
+.companyLogoutButton {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1px solid #eadbd7;
+    border-radius: 8px;
+    background: #fffaf8;
+    color: #a65349;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.companyLogoutButton:hover {
+    background: #f8eeeb;
+    border-color: #dfc4bd;
+}
+
+/* =========================================
+   DASHBOARD HEADING
+========================================= */
+
+.portalHeading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.portalHeading h1 {
+    margin: 0 0 9px;
+    color: #203b40;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.portalHeading p {
+    margin: 0;
+    color: #82918a;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.adminRefreshButton {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 17px;
+    background: #fffefa;
+    color: #49645b;
+    border: 1px solid #e2e8df;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.adminRefreshButton:hover {
+    border-color: #176b61;
+    color: #176b61;
+}
+
+.adminRefreshButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   STATISTICS CARDS
+========================================= */
+
+.adminStatsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 38px;
+}
+
+.adminStatCard {
+    min-height: 120px;
+    padding: 23px;
+    background: #fffefa;
+    border: 1px solid #e8ebe3;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+}
+
+.adminStatCard:hover {
+    border-color: #cbd9ce;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(32, 59, 64, 0.055);
+}
+
+.adminStatCardInfo p {
+    margin: 0 0 12px;
+    color: #82918a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+.adminStatCardInfo h2 {
+    margin: 0;
+    color: #203b40;
+    font-size: 29px;
+    font-weight: 700;
+}
+
+.adminStatIcon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background: #eaf2ed;
+    color: #28695b;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Individual statistic colors */
+
+.adminStatCard:nth-child(1) .adminStatIcon {
+    background: #eaf2ed;
+    color: #28695b;
+}
+
+.adminStatCard:nth-child(2) .adminStatIcon {
+    background: #f8eeeb;
+    color: #a65349;
+}
+
+.adminStatCard:nth-child(3) .adminStatIcon {
+    background: #f1f0e7;
+    color: #81764c;
+}
+
+.adminStatCard:nth-child(4) .adminStatIcon {
+    background: #eaf0ed;
+    color: #426b59;
+}
+
+/* =========================================
+   RECENT JOBS SECTION
+========================================= */
+
+.adminRecentJobsSection {
+    width: 100%;
+}
+
+.adminSectionHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.adminSectionHeading h2 {
+    margin: 0 0 7px;
+    color: #203b40;
+    font-size: 20px;
+}
+
+.adminSectionHeading p {
+    margin: 0;
+    color: #82918a;
+    font-size: 13px;
+}
+
+/* =========================================
+   FILTERS
+========================================= */
+
+.adminJobFilters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 19px 20px;
+    margin-bottom: 23px;
+    background: #fffefa;
+    border: 1px solid #e8ebe3;
+    border-radius: 11px;
+}
+
+.adminFilterGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 190px;
+}
+
+.adminFilterGroup label {
+    color: #62776d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.adminFilterGroup select {
+    min-width: 210px;
+    padding: 11px 13px;
+    border: 1px solid #dfe6de;
+    border-radius: 8px;
+    outline: none;
+    background: #fffefa;
+    color: #40564d;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.adminFilterGroup select:focus {
+    border-color: #4b8271;
+}
+
+/* =========================================
+   JOB CARD GRID
+========================================= */
+
+.adminOverviewJobsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.adminOverviewJobCard {
+    min-width: 0;
+    padding: 21px;
+    background: #fffefa;
+    border: 1px solid #e8ebe3;
+    border-radius: 12px;
+    transition: 0.2s ease;
+}
+
+.adminOverviewJobCard:hover {
+    border-color: #cbd9ce;
+    box-shadow: 0 7px 20px rgba(32, 59, 64, 0.055);
+    transform: translateY(-2px);
+}
+
+.adminOverviewJobTop {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 19px;
+}
+
+.adminCompanyLogoImage,
+.adminCompanyLogoFallback {
+    flex-shrink: 0;
+    border-radius: 9px;
+    object-fit: contain;
+    background: #f7f8f4;
+    border: 1px solid #e8ebe3;
+}
+
+.adminCompanyLogoFallback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #54766a;
+    box-sizing: border-box;
+}
+
+.adminOverviewJobInfo {
+    min-width: 0;
+}
+
+.adminOverviewJobInfo h3 {
+    margin: 0 0 6px;
+    color: #203b40;
+    font-size: 16px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.adminOverviewJobInfo p {
+    margin: 0;
+    color: #82918a;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* Job location */
+
+.adminJobLocation {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 17px;
+    color: #82918a;
+    font-size: 13px;
+}
+
+.adminJobLocation svg {
+    color: #718b7e;
+    flex-shrink: 0;
+}
+
+/* Job metadata */
+
+.adminOverviewJobMeta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 13px 0;
+    margin-bottom: 17px;
+    border-top: 1px solid #edf0e9;
+    border-bottom: 1px solid #edf0e9;
+}
+
+.adminApplicantCount {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #62776d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.adminApplicantCount svg {
+    color: #628477;
+}
+
+/* =========================================
+   JOB STATUS
+========================================= */
+
+.adminStatusBadge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.adminStatusBadge.active {
+    background: #eaf3ec;
+    color: #28704f;
+}
+
+.adminStatusBadge.closed {
+    background: #f8eeeb;
+    color: #a65349;
+}
+
+.adminStatusDot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+/* =========================================
+   JOB CARD BUTTONS
+========================================= */
+
+.adminOverviewJobActions {
+    display: flex;
+    gap: 10px;
+}
+
+.adminViewDetailsButton,
+.adminViewApplicantsButton {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 11px 9px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.adminViewDetailsButton {
+    background: #fffefa;
+    border: 1px solid #dce5dc;
+    color: #49645b;
+}
+
+.adminViewDetailsButton:hover {
+    background: #f1f5ef;
+    border-color: #a9c2b1;
+}
+
+.adminViewApplicantsButton {
+    background: #28695b;
+    border: 1px solid #28695b;
+    color: #fff;
+}
+
+.adminViewApplicantsButton:hover {
+    background: #205548;
+    border-color: #205548;
+}
+
+/* =========================================
+   EMPTY / LOADING / ERROR
+========================================= */
+
+.adminLoading,
+.adminEmptyState {
+    padding: 55px 20px;
+    background: #fffefa;
+    border: 1px solid #e8ebe3;
+    border-radius: 11px;
+    text-align: center;
+    color: #82918a;
+}
+
+.adminEmptyState svg {
+    margin-bottom: 12px;
+}
+
+.adminEmptyState h3 {
+    margin: 0 0 8px;
+    color: #365249;
+    font-size: 17px;
+}
+
+.adminEmptyState p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.adminDashboardError {
+    padding: 13px 16px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background: #f8eeeb;
+    color: #a65349;
+    border: 1px solid #eadbd7;
+    font-size: 13px;
+}
+
+/* =========================================
+   MODAL OVERLAY
+========================================= */
+
+.adminModalOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(24, 42, 37, 0.58);
+    backdrop-filter: blur(3px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    overflow-y: auto;
+}
+
+/* =========================================
+   MODAL CONTAINER
+========================================= */
+
+.adminJobDetailsModal {
+    width: 100%;
+    max-width: 790px;
+    max-height: 92vh;
+    overflow-y: auto;
+    background: #fffefa;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.2);
+    animation: adminModalAppear 0.22s ease;
+}
+
+@keyframes adminModalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   MODAL HEADER
+========================================= */
+
+.adminModalHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 25px 28px;
+    border-bottom: 1px solid #e8ebe3;
+}
+
+.adminModalEyebrow {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #28695b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.adminModalHeader h2 {
+    margin: 0 0 7px;
+    color: #203b40;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.adminModalHeader p {
+    margin: 0;
+    color: #82918a;
+    font-size: 13px;
+}
+
+.adminModalClose {
+    width: 37px;
+    height: 37px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 8px;
+    background: #f0f2ec;
+    color: #62776d;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.adminModalClose:hover {
+    background: #f8eeeb;
+    color: #a65349;
+}
+
+/* =========================================
+   MODAL BODY
+========================================= */
+
+.adminModalBody {
+    padding: 26px 28px;
+}
+
+.adminModalJobOverview {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 19px;
+    background: #f5f6f0;
+    border: 1px solid #e8ebe3;
+    border-radius: 11px;
+    margin-bottom: 20px;
+}
+
+.adminModalJobMainInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.adminModalJobMainInfo h3 {
+    margin: 0 0 6px;
+    color: #203b40;
+    font-size: 19px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.adminModalJobMainInfo > p {
+    margin: 0 0 8px;
+    color: #49645b;
+    font-size: 13px;
+}
+
+.adminModalLocation {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #82918a;
+    font-size: 12px;
+}
+
+/* =========================================
+   QUICK INFO CARDS
+========================================= */
+
+.adminModalQuickInfo {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 27px;
+}
+
+.adminQuickInfoItem {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+    padding: 14px;
+    background: #fffefa;
+    border: 1px solid #e8ebe3;
+    border-radius: 9px;
+}
+
+.adminQuickInfoIcon {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf2ed;
+    color: #28695b;
+    border-radius: 8px;
+}
+
+.adminQuickInfoItem > div:last-child {
+    min-width: 0;
+}
+
+.adminQuickInfoItem span {
+    display: block;
+    margin-bottom: 5px;
+    color: #82918a;
+    font-size: 11px;
+}
+
+.adminQuickInfoItem strong {
+    display: block;
+    color: #203b40;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   MODAL INFORMATION SECTIONS
+========================================= */
+
+.adminModalSection {
+    padding: 21px 0;
+    border-top: 1px solid #e8ebe3;
+}
+
+.adminModalSectionHeading {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 20px;
+}
+
+.adminModalSectionIcon {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf2ed;
+    color: #28695b;
+    border-radius: 8px;
+}
+
+.adminModalSectionHeading h3 {
+    margin: 0 0 4px;
+    color: #203b40;
+    font-size: 15px;
+}
+
+.adminModalSectionHeading p {
+    margin: 0;
+    color: #82918a;
+    font-size: 11px;
+}
+
+/* Detail fields */
+
+.adminDetailsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px 22px;
+}
+
+.adminDetailItem {
+    min-width: 0;
+    padding: 12px 13px;
+    background: #f7f8f4;
+    border: 1px solid #edf0e9;
+    border-radius: 8px;
+}
+
+.adminDetailItem.wide {
+    grid-column: 1 / -1;
+}
+
+.adminDetailItem span {
+    display: block;
+    margin-bottom: 7px;
+    color: #82918a;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.adminDetailItem p {
+    margin: 0;
+    color: #40564d;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+/* =========================================
+   COMPANY INFORMATION IN MODAL
+========================================= */
+
+.adminModalCompanyHeader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    margin-bottom: 17px;
+    background: #f5f6f0;
+    border: 1px solid #e8ebe3;
+    border-radius: 9px;
+}
+
+.adminModalCompanyHeader h4 {
+    margin: 0 0 5px;
+    color: #203b40;
+    font-size: 14px;
+}
+
+.adminModalCompanyHeader span {
+    color: #82918a;
+    font-size: 11px;
+}
+
+/* =========================================
+   MODAL FOOTER
+========================================= */
+
+.adminModalFooter {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 11px;
+    padding: 17px 28px;
+    background: #fffefa;
+    border-top: 1px solid #e8ebe3;
+}
+
+.adminModalFooter .adminViewApplicantsButton {
+    flex: initial;
+    padding: 11px 17px;
+}
+
+.adminModalCancelButton {
+    padding: 11px 19px;
+    background: #fffefa;
+    border: 1px solid #dce5dc;
+    border-radius: 8px;
+    color: #49645b;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.adminModalCancelButton:hover {
+    background: #f1f5ef;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+    .adminStatsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .adminOverviewJobsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .companyNavContainer {
+        padding: 0 25px;
+    }
+}
+
+@media (max-width: 760px) {
+    .companyNavContainer {
+        padding: 15px 18px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .companyNavLinks {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        border-top: 1px solid #edf0e9;
+        padding-top: 10px;
+    }
+
+    .companyNavButton {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .companyLogoutButton {
+        margin-left: auto;
+    }
+
+    .adminOverviewJobsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .adminModalQuickInfo {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .adminStatsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .portalHeading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .adminDetailsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .adminDetailItem.wide {
+        grid-column: auto;
+    }
+
+    .adminOverviewJobActions {
+        flex-direction: column;
+    }
+
+    .adminModalOverlay {
+        padding: 10px;
+    }
+
+    .adminModalHeader,
+    .adminModalBody {
+        padding: 18px;
+    }
+
+    .adminModalJobOverview {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .adminModalFooter {
+        padding: 15px 18px;
+    }
+}

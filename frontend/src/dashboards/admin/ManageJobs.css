@@ -1,0 +1,194 @@
+
+/* =========================================
+   MANAGE JOBS PAGE
+========================================= */
+
+/* Main page wrapper */
+.portalDashboard.manageJobsPage {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* =========================================
+   NAVBAR FIX
+========================================= */
+
+.manageJobsPage > .companyHeader {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    z-index: 100;
+    transform: none;
+}
+
+.manageJobsPage .companyNav {
+    width: 100%;
+    margin: 0;
+}
+
+.manageJobsPage .companyNavContainer {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.manageJobsPage .portalMain {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 34px 45px 60px;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   JOB GRID
+========================================= */
+
+.manageJobsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* =========================================
+   JOB CARD
+========================================= */
+
+.manageJobCard {
+    min-width: 0;
+    padding: 18px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Company logo */
+.manageJobLogo,
+.manageCompanyLogo {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    object-fit: cover;
+}
+
+/* Job title and company */
+.manageJobInfo h3 {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.manageJobInfo p {
+    font-size: 13px;
+}
+
+/* Job status */
+.manageJobStatus {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.manageJobSkills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 8px;
+}
+
+.manageJobSkills span {
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.manageJobActions {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.manageJobActions button {
+    padding: 9px 10px;
+    font-size: 12px;
+}
+
+/* =========================================
+   JOB DETAILS MODAL
+========================================= */
+
+.manageJobsPage .adminDetailsGrid {
+    gap: 10px;
+}
+
+.manageJobsPage .adminViewDetailsButton,
+.manageJobsPage .adminModalClose {
+    font-family: inherit;
+}
+
+/* Delete button */
+.manageJobsPage .manageJobDelete {
+    color: #dc2626;
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+.manageJobsPage .manageJobDelete:hover {
+    background: #fee2e2;
+}
+
+/* Delete confirmation */
+.manageJobsPage .manageJobConfirm {
+    max-width: 420px;
+    padding: 26px;
+    text-align: center;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+/* Medium screens */
+@media (max-width: 1050px) {
+    .manageJobsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .manageJobsPage .portalMain {
+        padding: 30px 25px 50px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .manageJobsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .manageJobsPage .portalMain {
+        padding: 24px 16px 40px;
+    }
+}
