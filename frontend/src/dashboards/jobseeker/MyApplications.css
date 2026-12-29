@@ -1,0 +1,325 @@
+
+.myApplicationsPage {
+    min-height: 100vh;
+    background: #f5f7f6;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.myApplicationsContainer {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 30px 25px;
+}
+
+.myApplicationsHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.myApplicationsSubtitle {
+    color: #66877a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.myApplicationsHeader h1 {
+    color: #263c35;
+    font-size: 27px;
+    margin: 7px 0;
+}
+
+.myApplicationsHeader p {
+    color: #7a8983;
+    font-size: 13px;
+    margin: 0;
+}
+
+.applicationsCount {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 15px;
+    background: #e5eee9;
+    color: #315e4d;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.applicationStats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.applicationStatCard {
+    background: white;
+    border: 1px solid #e5ebe7;
+    border-radius: 10px;
+    padding: 15px 18px;
+}
+
+.applicationStatCard span {
+    color: #849188;
+    font-size: 12px;
+}
+
+.applicationStatCard h2 {
+    color: #315e4d;
+    font-size: 23px;
+    margin: 8px 0 0;
+}
+
+.applicationsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.applicationCard {
+    background: white;
+    border: 1px solid #e5ebe7;
+    border-radius: 11px;
+    padding: 16px;
+    min-width: 0;
+    transition: 0.2s ease;
+}
+
+.applicationCard:hover {
+    border-color: #a8c4b5;
+    box-shadow: 0 5px 16px rgba(44, 75, 60, 0.07);
+    transform: translateY(-2px);
+}
+
+.applicationCardTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.applicationCompany {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+
+.applicationLogo,
+.applicationLogoFallback {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border: 1px solid #e5ebe7;
+    border-radius: 9px;
+    object-fit: contain;
+    padding: 4px;
+    background: white;
+}
+
+.applicationLogoFallback {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #527765;
+    background: #eaf1ed;
+}
+
+.applicationCompany h3 {
+    color: #344b40;
+    font-size: 12px;
+    margin: 0 0 3px;
+    overflow-wrap: anywhere;
+}
+
+.applicationCompany span {
+    color: #929d97;
+    font-size: 10px;
+}
+
+.applicationStatus {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border-radius: 20px;
+    padding: 6px 9px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.applicationStatus.pending {
+    color: #a87524;
+    background: #fff4df;
+}
+.applicationStatus.shortlisted { background: #e7efff; color: #315da8; }
+
+.applicationStatus.accepted {
+    color: #34734e;
+    background: #e8f3eb;
+}
+
+.applicationStatus.rejected {
+    color: #b54c45;
+    background: #fbeceb;
+}
+
+.applicationJobTitle {
+    color: #293e34;
+    font-size: 16px;
+    margin: 17px 0 14px;
+}
+
+.applicationDetails {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 11px 8px;
+}
+
+.applicationDetails span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #77847d;
+    font-size: 10px;
+    overflow-wrap: anywhere;
+}
+
+.applicationDetails svg {
+    width: 13px;
+    height: 13px;
+    color: #648775;
+    flex-shrink: 0;
+}
+
+.applicationCardBottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    border-top: 1px solid #edf0ed;
+    margin-top: 15px;
+    padding-top: 12px;
+}
+
+.applicationDates {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #87938c;
+    font-size: 10px;
+}
+
+.applicationDates span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.applicationViewButton,
+.applicationsEmpty button {
+    border: none;
+    background: #416e59;
+    color: white;
+    padding: 8px 11px;
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.applicationViewButton:hover,
+.applicationsEmpty button:hover {
+    background: #315844;
+}
+
+.applicationsEmpty,
+.applicationsMessage {
+    background: white;
+    border: 1px solid #e5ebe7;
+    border-radius: 11px;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.applicationsEmptyIcon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #eaf1ed;
+    color: #527765;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+}
+
+.applicationsEmpty h2 {
+    color: #344b40;
+    font-size: 18px;
+}
+
+.applicationsEmpty p,
+.applicationsMessage p {
+    color: #87938c;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.applicationsError {
+    padding: 13px 16px;
+    color: #b54c45;
+    background: #fbeceb;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.applicationsLoader {
+    width: 28px;
+    height: 28px;
+    border: 3px solid #dce8e0;
+    border-top-color: #416e59;
+    border-radius: 50%;
+    animation: applicationsSpin 0.8s linear infinite;
+    margin: 0 auto 15px;
+}
+
+@keyframes applicationsSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 950px) {
+    .applicationsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .applicationStats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .myApplicationsContainer {
+        padding: 22px 14px;
+    }
+
+    .myApplicationsHeader {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .applicationsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .applicationStats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

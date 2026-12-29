@@ -1,0 +1,1086 @@
+
+/* =====================================================
+   JOB SEEKER DASHBOARD
+   Premium Professional Recruitment Platform
+   Theme: Ivory | Forest Green | Sage
+===================================================== */
+
+.jsd {
+    --primary: #28594e;
+    --primary-dark: #1d443a;
+    --primary-light: #e8f1eb;
+    --accent: #9ab8a3;
+    --heading: #263f37;
+    --text: #718078;
+    --muted: #929d95;
+    --border: #e8ece5;
+    --surface: #ffffff;
+    --background: #f7f8f4;
+
+    min-height: calc(100vh - 86px);
+    padding: 38px 5.5%;
+    background: var(--background);
+    color: var(--heading);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.jsd *,
+.jsd *::before,
+.jsd *::after {
+    box-sizing: border-box;
+}
+
+/* =====================================================
+   WELCOME SECTION
+===================================================== */
+
+.jsdWelcome {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+
+    padding: 39px 42px;
+    margin-bottom: 30px;
+
+    background: linear-gradient(
+        115deg,
+        #e9f1e9 0%,
+        #edf3eb 55%,
+        #e2ede5 100%
+    );
+
+    border: 1px solid #dce8dc;
+    border-radius: 22px;
+}
+
+/* Decorative circles */
+
+.jsdWelcome::before {
+    content: '';
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    right: 13%;
+    top: -170px;
+    border: 1px solid rgba(61, 112, 91, 0.12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.jsdWelcome::after {
+    content: '';
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    right: 5%;
+    bottom: -130px;
+    border: 1px solid rgba(61, 112, 91, 0.12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.jsdWelcome > div {
+    position: relative;
+    z-index: 1;
+}
+
+.jsdWelcomeLabel {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #5b8370;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.jsdWelcome h1 {
+    margin: 13px 0 9px;
+    color: #24473d;
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 750;
+    letter-spacing: -1px;
+    line-height: 1.25;
+}
+
+.jsdWelcome h1::after {
+    display: none;
+}
+
+.jsdWelcome p {
+    max-width: 540px;
+    margin: 0;
+    color: #74887b;
+    font-size: 13.5px;
+    line-height: 1.8;
+}
+
+.jsdBrowseButton {
+    position: relative;
+    z-index: 2;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    flex-shrink: 0;
+    padding: 14px 21px;
+
+    background: #28594e;
+    color: #ffffff;
+
+    border: 1px solid #28594e;
+    border-radius: 11px;
+
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.jsdBrowseButton:hover {
+    background: #1c4439;
+    border-color: #1c4439;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(40, 89, 78, 0.18);
+}
+
+/* =====================================================
+   STATISTICS SECTION
+===================================================== */
+
+.jsdStats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 21px;
+
+    margin-bottom: 43px;
+    max-width: 900px;
+}
+
+.jsdStatCard {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    gap: 19px;
+
+    min-height: 125px;
+    padding: 23px 25px;
+
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+
+    text-align: left;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.jsdStatCard::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    right: -40px;
+    bottom: -50px;
+    background: #f2f6f0;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.jsdStatCard:hover {
+    transform: translateY(-5px);
+    border-color: #c4d9ca;
+    box-shadow: 0 12px 28px rgba(37, 78, 62, 0.08);
+}
+
+.jsdStatCard:hover::after {
+    transform: scale(1.5);
+}
+
+.jsdStatIcon {
+    position: relative;
+    z-index: 1;
+
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+    background: #eaf2eb;
+    color: #397464;
+}
+
+.jsdStatCard > div:last-child {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.jsdStatCard strong {
+    color: #294b40;
+    font-size: 29px;
+    font-weight: 750;
+    line-height: 1;
+}
+
+.jsdStatCard span {
+    color: #829087;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+/* =====================================================
+   RECENT JOBS SECTION HEADING
+===================================================== */
+
+.jsdRecentSection {
+    width: 100%;
+}
+
+.jsdSectionHeading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+
+    margin-bottom: 24px;
+}
+
+.jsdSectionLabel {
+    color: #72917e;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.jsdSectionHeading h2 {
+    color: #29483e;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+    margin: 8px 0 6px;
+}
+
+.jsdSectionHeading p {
+    margin: 0;
+    color: #89968e;
+    font-size: 12.5px;
+    line-height: 1.7;
+}
+
+.jsdViewAll {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 0;
+    border: none;
+    background: transparent;
+
+    color: #397363;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 750;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.jsdViewAll:hover {
+    color: #1c4439;
+    transform: translateX(4px);
+}
+
+/* =====================================================
+   JOB GRID
+===================================================== */
+
+.jsdJobsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+/* =====================================================
+   JOB CARD
+===================================================== */
+
+.jsdJobCard {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+
+    padding: 25px;
+
+    background: #ffffff;
+    border: 1px solid #e8ece5;
+    border-radius: 18px;
+
+    transition: all 0.28s ease;
+}
+
+.jsdJobCard:hover {
+    transform: translateY(-5px);
+    border-color: #c5d9cb;
+    box-shadow: 0 14px 35px rgba(37, 78, 62, 0.09);
+}
+
+/* =====================================================
+   COMPANY INFORMATION
+===================================================== */
+
+.jsdJobTop {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 20px;
+}
+
+.jsdCompanyLogo {
+    width: 51px;
+    height: 51px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #edf3ed;
+    border: 1px solid #e6eee6;
+    border-radius: 13px;
+
+    color: #527d69;
+    overflow: hidden;
+}
+
+.jsdCompanyLogo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 3px;
+}
+
+.jsdJobCompany {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.jsdJobCompany span {
+    color: #38574b;
+    font-size: 13px;
+    font-weight: 750;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.jsdJobCompany small {
+    color: #92a096;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.jsdAppliedBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    margin-left: auto;
+    padding: 7px 10px;
+
+    background: #e9f4e9;
+    border: 1px solid #d9ead9;
+    border-radius: 30px;
+
+    color: #39774d;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+/* =====================================================
+   JOB TITLE
+===================================================== */
+
+.jsdJobTitle {
+    margin: 0 0 17px;
+
+    color: #29483e;
+    font-size: 19px;
+    font-weight: 750;
+    line-height: 1.4;
+    letter-spacing: -0.3px;
+}
+
+/* =====================================================
+   JOB DETAILS
+===================================================== */
+
+.jsdJobInfo {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 12px;
+
+    padding: 17px 0;
+    border-top: 1px solid #eff1eb;
+    border-bottom: 1px solid #eff1eb;
+}
+
+.jsdJobInfo span {
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #819087;
+    font-size: 11.5px;
+    font-weight: 550;
+
+    overflow-wrap: anywhere;
+}
+
+.jsdJobInfo svg {
+    flex-shrink: 0;
+    color: #719783;
+}
+
+/* =====================================================
+   JOB DESCRIPTION
+===================================================== */
+
+.jsdJobDescription {
+    min-height: 66px;
+    margin: 17px 0 21px;
+
+    color: #7c8981;
+    font-size: 12.5px;
+    line-height: 1.85;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* =====================================================
+   JOB ACTION BUTTONS
+===================================================== */
+
+.jsdJobActions {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.jsdDetailsButton,
+.jsdApplyButton {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px 13px;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 750;
+
+    cursor: pointer;
+    transition: all 0.23s ease;
+}
+
+.jsdDetailsButton {
+    background: #f3f7f2;
+    border: 1px solid #dce8dd;
+    color: #396a56;
+}
+
+.jsdDetailsButton:hover {
+    background: #e7f0e7;
+    border-color: #b7d1bd;
+    transform: translateY(-2px);
+}
+
+.jsdApplyButton {
+    background: #28594e;
+    border: 1px solid #28594e;
+    color: #ffffff;
+}
+
+.jsdApplyButton:hover:not(:disabled) {
+    background: #1b4439;
+    border-color: #1b4439;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(40, 89, 78, 0.15);
+}
+
+.jsdApplyButton:disabled {
+    cursor: not-allowed;
+}
+
+.jsdApplyButton.applied {
+    background: #eaf3eb;
+    border-color: #d2e4d4;
+    color: #39764d;
+    opacity: 1;
+}
+
+/* =====================================================
+   APPLICATION MESSAGE
+===================================================== */
+
+.jsdMessage {
+    padding: 14px 17px;
+    margin-bottom: 20px;
+
+    border: 1px solid #d7e9d9;
+    border-radius: 11px;
+
+    background: #edf6ed;
+    color: #39744d;
+
+    font-size: 12.5px;
+    font-weight: 650;
+}
+
+/* =====================================================
+   EMPTY JOB STATE
+===================================================== */
+
+.jsdEmpty {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 60px 20px;
+
+    background: #ffffff;
+    border: 1px dashed #cbdacf;
+    border-radius: 18px;
+
+    text-align: center;
+}
+
+.jsdEmpty > svg {
+    color: #709681;
+    margin-bottom: 13px;
+}
+
+.jsdEmpty h3 {
+    margin: 0 0 8px;
+    color: #315747;
+    font-size: 19px;
+}
+
+.jsdEmpty p {
+    margin: 0;
+    color: #8a968e;
+    font-size: 12.5px;
+}
+
+.jsdEmpty button {
+    margin-top: 20px;
+    padding: 12px 21px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #28594e;
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.jsdEmpty button:hover {
+    background: #1b4439;
+    transform: translateY(-2px);
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+@media (min-width: 1500px) {
+    .jsd {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .jsdJobsGrid {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .jsd {
+        padding: 30px 4%;
+    }
+
+    .jsdJobsGrid {
+        gap: 17px;
+    }
+
+    .jsdJobCard {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 750px) {
+    .jsdWelcome {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 28px;
+    }
+
+    .jsdJobsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .jsdStats {
+        gap: 13px;
+    }
+}
+
+@media (max-width: 520px) {
+    .jsd {
+        padding: 23px 15px;
+    }
+
+    .jsdWelcome {
+        padding: 23px 20px;
+        border-radius: 16px;
+    }
+
+    .jsdWelcome h1 {
+        font-size: 25px;
+    }
+
+    .jsdStats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-bottom: 32px;
+    }
+
+    .jsdStatCard {
+        min-height: 100px;
+        padding: 18px;
+    }
+
+    .jsdSectionHeading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .jsdSectionHeading h2 {
+        font-size: 22px;
+    }
+
+    .jsdJobCard {
+        padding: 18px;
+    }
+
+    .jsdJobTitle {
+        font-size: 17px;
+    }
+
+    .jsdJobActions {
+        flex-direction: column;
+    }
+
+    .jsdDetailsButton,
+    .jsdApplyButton {
+        width: 100%;
+    }
+}
+
+/* =====================================================
+   ACCESSIBILITY
+===================================================== */
+
+.jsd button:focus-visible {
+    outline: 3px solid rgba(75, 139, 111, 0.35);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .jsd *,
+    .jsd *::before,
+    .jsd *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* =====================================================
+   SAVE JOB STAR BUTTON
+===================================================== */
+
+.jsdSaveButton {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #e3ebe3;
+    border-radius: 10px;
+    background: #f7faf6;
+    color: #91a196;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.jsdSaveButton:hover {
+    background: #fff8e5;
+    border-color: #e8c76c;
+    color: #d6a52c;
+}
+
+.jsdSaveButton.saved {
+    background: #fff8e5;
+    border-color: #e8c76c;
+    color: #d6a52c;
+}
+
+/* =====================================================
+   JOB DETAILS MODAL - BLURRED BACKGROUND
+===================================================== */
+
+.jsdModalOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+
+    background: rgba(22, 37, 30, 0.48);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+
+    animation: jsdOverlayAppear 0.2s ease;
+}
+
+.jsdDetailsModal {
+    position: relative;
+
+    width: 100%;
+    max-width: 760px;
+    max-height: 88vh;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 32px;
+
+    background: #ffffff;
+    border: 1px solid #e2eae2;
+    border-radius: 20px;
+
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.2);
+
+    overflow: hidden;
+    animation: jsdModalAppear 0.25s ease;
+}
+
+/* Close button */
+
+.jsdModalClose {
+    position: absolute;
+    top: 17px;
+    right: 17px;
+    z-index: 2;
+
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f2f6f1;
+    border: 1px solid #e2eae1;
+    border-radius: 50%;
+
+    color: #426452;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.jsdModalClose:hover {
+    background: #28594e;
+    color: #ffffff;
+    transform: rotate(90deg);
+}
+
+/* Modal heading */
+
+.jsdModalHeader {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    padding-right: 45px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #edf0eb;
+}
+
+.jsdModalLogo {
+    width: 65px;
+    height: 65px;
+}
+
+.jsdModalCompany {
+    color: #72917e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.jsdModalHeader h2 {
+    margin: 6px 0 0;
+    color: #29483e;
+    font-size: 24px;
+    font-weight: 750;
+}
+
+/* Job information */
+
+.jsdModalMeta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px 22px;
+
+    padding: 19px 0;
+    border-bottom: 1px solid #edf0eb;
+}
+
+.jsdModalMeta span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #75867b;
+    font-size: 12px;
+}
+
+.jsdModalMeta svg {
+    color: #719783;
+}
+
+/* Scrollable details */
+
+.jsdModalBody {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+
+    padding: 5px 8px 15px 0;
+}
+
+.jsdModalBody::-webkit-scrollbar {
+    width: 6px;
+}
+
+.jsdModalBody::-webkit-scrollbar-thumb {
+    background: #cbdacf;
+    border-radius: 10px;
+}
+
+.jsdModalSection {
+    margin-top: 21px;
+}
+
+.jsdModalSection h3 {
+    margin: 0 0 10px;
+
+    color: #315747;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.jsdModalSection p,
+.jsdModalSection li {
+    color: #78877e;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.jsdModalSection p {
+    margin: 0;
+}
+
+.jsdModalSection ul {
+    padding-left: 21px;
+    margin: 0;
+}
+
+.jsdModalSection li {
+    padding-left: 4px;
+    margin-bottom: 5px;
+}
+
+/* Modal buttons */
+
+.jsdModalActions {
+    display: flex;
+    gap: 12px;
+
+    padding-top: 20px;
+    border-top: 1px solid #edf0eb;
+}
+
+.jsdModalActions .jsdApplyButton {
+    flex: 1;
+    min-height: 47px;
+}
+
+.jsdModalSaveButton {
+    min-width: 125px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 12px 17px;
+
+    background: #f5f8f3;
+    border: 1px solid #dce8dd;
+    border-radius: 10px;
+
+    color: #396a56;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 750;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.jsdModalSaveButton:hover {
+    background: #fff8e5;
+    border-color: #e8c76c;
+    color: #d6a52c;
+}
+
+.jsdModalMessage {
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/* Animations */
+
+@keyframes jsdOverlayAppear {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes jsdModalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* =====================================================
+   RESPONSIVE JOB GRID
+===================================================== */
+
+@media (min-width: 1101px) {
+    .jsdJobsGrid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 751px) and (max-width: 1100px) {
+    .jsdJobsGrid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 521px) and (max-width: 750px) {
+    .jsdJobsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .jsdJobsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .jsdModalOverlay {
+        padding: 12px;
+    }
+
+    .jsdDetailsModal {
+        max-height: 94vh;
+        padding: 22px 17px;
+        border-radius: 16px;
+    }
+
+    .jsdModalHeader h2 {
+        font-size: 19px;
+    }
+
+    .jsdModalActions {
+        flex-direction: column;
+    }
+
+    .jsdModalSaveButton {
+        width: 100%;
+        min-height: 44px;
+    }
+}
+.jsdRecommendations { margin-bottom: 40px; }
+.jsdMatchCard { border-color: #d2e3d6; background: linear-gradient(155deg, #fff 65%, #f1f8f1); }
+.jsdMatchBadge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 20px; background: #e5f2e7; color: #316344; font-size: 12px; font-weight: 700; }
+.jsdMatchCompany { color: #64766a; font-size: 14px; margin: 0 0 10px; }
+.jsdMatchSkills { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+.jsdMatchSkills span { padding: 5px 9px; border: 1px solid #d9e6d9; border-radius: 20px; color: #41664b; background: #f2f8f0; font-size: 11px; font-weight: 600; }
