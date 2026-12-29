@@ -1,0 +1,442 @@
+
+/* =====================================
+   COMPANIES PAGE
+===================================== */
+
+.publicPage {
+    min-height: 100vh;
+    background: #f6f8f6;
+    color: #354d3d;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* MAIN CONTAINER */
+
+.publicContainer {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 3% 70px;
+}
+
+/* HERO - MATCH FIND JOBS PAGE */
+
+.publicPageHero {
+    position: relative;
+    overflow: hidden;
+    background: #eaf0e9;
+    border: none;
+    border-bottom: 1px solid #dfe7df;
+    border-radius: 0;
+    margin: 0 -3.2vw 45px;
+    padding: 65px 7%;
+}
+
+.publicPageHero::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    right: 8%;
+    top: -120px;
+    border: 35px solid rgba(82, 107, 88, 0.06);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.publicKicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #637b67;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.publicPageHero h1 {
+    position: relative;
+    z-index: 1;
+    font-size: clamp(34px, 4vw, 49px);
+    line-height: 1.15;
+    margin: 18px 0 14px;
+    color: #354d3d;
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+.publicPageHero p {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+    color: #68766b;
+    line-height: 1.8;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* SEARCH */
+
+.publicToolbar {
+    margin: 0 0 35px;
+}
+
+.publicSearch {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    height: 56px;
+    padding: 0 20px;
+    background: #ffffff;
+    border: 1px solid #e1e7e1;
+    border-radius: 11px;
+    color: #7b897e;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.publicSearch:focus-within {
+    border-color: #819985;
+    box-shadow: 0 0 0 3px rgba(82, 107, 88, 0.08);
+}
+
+.publicSearch input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+    color: #354d3d;
+}
+
+.publicSearch input::placeholder {
+    color: #9aa49b;
+}
+
+/* RESULTS HEADER */
+
+.publicResults {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 38px 0 22px;
+}
+
+.publicResults h2 {
+    font-size: 23px;
+    font-weight: 750;
+    color: #354d3d;
+    margin: 0;
+}
+
+.publicResults span {
+    color: #526b58;
+    background: #e8efe8;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px 16px;
+    border-radius: 22px;
+    white-space: nowrap;
+}
+
+/* COMPANY GRID */
+
+.publicCardGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.publicCard {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid #e5eae5;
+    border-radius: 12px;
+    padding: 22px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.publicCard:hover {
+    transform: translateY(-4px);
+    border-color: #cbd9ca;
+    box-shadow: 0 9px 25px rgba(45, 69, 49, 0.08);
+}
+
+.publicCardTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.publicCardIcon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #edf2ed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #58765d;
+    overflow: hidden;
+}
+
+.publicCardIcon svg {
+    width: 25px;
+    height: 25px;
+}
+
+.publicCardIcon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 5px;
+    background: white;
+}
+
+.publicPill {
+    background: #edf3ed;
+    color: #527057;
+    border-radius: 20px;
+    padding: 7px 11px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.publicCard h3 {
+    font-size: 17px;
+    font-weight: 750;
+    color: #354d3d;
+    margin: 0 0 11px;
+    overflow-wrap: anywhere;
+}
+
+.publicCardDescription {
+    color: #78837a;
+    font-size: 12px;
+    line-height: 1.8;
+    min-height: 65px;
+    margin: 0 0 14px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.publicMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    color: #68756b;
+    font-size: 12px;
+    margin: 15px 0 20px;
+}
+
+.publicMeta span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
+
+.publicMeta svg {
+    flex-shrink: 0;
+    color: #718676;
+}
+
+/* BUTTONS */
+
+.publicCardButton,
+.publicPrimary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    min-height: 44px;
+    margin-top: auto;
+    padding: 10px 14px;
+    border: 1px solid #526b58;
+    border-radius: 8px;
+    background: #526b58;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.publicCardButton:hover,
+.publicPrimary:hover {
+    background: #354d3d;
+    border-color: #354d3d;
+}
+
+.publicCardButton:active,
+.publicPrimary:active {
+    transform: scale(0.98);
+}
+
+/* EMPTY AND ERROR */
+
+.publicEmpty,
+.publicAlert {
+    background: #ffffff;
+    border: 1px solid #e5ebe5;
+    border-radius: 11px;
+    padding: 40px 20px;
+    text-align: center;
+    color: #68756b;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.publicAlert {
+    color: #a94442;
+    border-color: #efd6d4;
+    background: #fffafa;
+}
+
+/* COMPANY DETAILS MODAL */
+
+.publicModalBackdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(20, 30, 22, 0.58);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    backdrop-filter: blur(3px);
+}
+
+.publicModal {
+    position: relative;
+    background: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    border: 1px solid #e5ebe5;
+    border-radius: 14px;
+    padding: 38px;
+    max-height: 85vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.16);
+    animation: companyModalIn 0.2s ease;
+}
+
+@keyframes companyModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.publicModalClose {
+    position: absolute;
+    top: 15px;
+    right: 17px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background: #edf3ec;
+    color: #354d3d;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.publicModalClose:hover {
+    background: #dce8dc;
+}
+
+.publicModal h2 {
+    color: #354d3d;
+    font-size: 26px;
+    font-weight: 750;
+    margin: 18px 0 12px;
+    overflow-wrap: anywhere;
+}
+
+.publicModal > p {
+    color: #718074;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.publicModal .publicMeta {
+    padding: 18px 0;
+    border-top: 1px solid #edf0ec;
+    border-bottom: 1px solid #edf0ec;
+    margin: 22px 0;
+}
+
+.publicPrimary {
+    margin-top: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1250px) {
+    .publicCardGrid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .publicCardGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .publicPageHero {
+        padding: 50px 6%;
+    }
+}
+
+@media (max-width: 600px) {
+    .publicContainer {
+        padding: 0 5% 50px;
+    }
+
+    .publicPageHero {
+        margin: 0 -5.6vw 30px;
+        padding: 38px 6%;
+    }
+
+    .publicPageHero h1 {
+        font-size: 33px;
+    }
+
+    .publicCardGrid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .publicCard {
+        padding: 21px;
+    }
+
+    .publicResults {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .publicModal {
+        padding: 35px 23px 25px;
+    }
+}

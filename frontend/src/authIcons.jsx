@@ -1,0 +1,14 @@
+const Glyph = ({ children, size = 17, className = '' }) => <span aria-hidden="true" className={`authGlyph ${className}`} style={{ width: size, height: size, fontSize: Math.max(14, size) }}>{children}</span>;
+export const AlertCircle = props => <Glyph {...props}>!</Glyph>;
+export const CheckCircle = props => <Glyph {...props}>✓</Glyph>;
+export const Eye = props => <Glyph {...props}>◉</Glyph>;
+export const EyeOff = props => <Glyph {...props}>⊘</Glyph>;
+export const X = props => <Glyph {...props}>×</Glyph>;
+export const Mail = props => <Glyph {...props}>✉</Glyph>;
+export const LockKeyhole = props => <Glyph {...props}>▣</Glyph>;
+export const LogIn = props => <Glyph {...props}>→</Glyph>;
+export const UserRound = props => <Glyph {...props}>◉</Glyph>;
+export const KeyRound = props => <Glyph {...props}>⚿</Glyph>;
+export const Building2 = props => <Glyph {...props}>▥</Glyph>;
+export const MapPin = props => <Glyph {...props}>⌖</Glyph>;
+export const Phone = props => <Glyph {...props}>☎</Glyph>;

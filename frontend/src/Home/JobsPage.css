@@ -1,0 +1,667 @@
+
+/* =====================================
+   PUBLIC JOBS PAGE
+===================================== */
+
+.publicJobsPage {
+    min-height: 100vh;
+    background: #f7f9f6;
+    color: #29392e;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* HERO */
+
+.publicJobsHero {
+    background: #eaf0e9;
+    padding: 55px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    color: #354d3d;
+    border-bottom: 1px solid #e1e9df;
+}
+
+.publicJobsHero h1 {
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 750;
+    letter-spacing: -1px;
+    margin: 13px 0;
+}
+
+.publicJobsHero p {
+    color: #66736a;
+    max-width: 620px;
+    line-height: 1.8;
+    font-size: 14px;
+    margin: 0;
+}
+
+.publicJobsEyebrow {
+    color: #637b67;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+}
+
+/* MAIN CONTENT */
+
+.publicJobsContent {
+    max-width: 1500px;
+    width: 94%;
+    margin: auto;
+    padding: 42px 0 75px;
+}
+
+.publicJobsHeading,
+.publicJobsToolbar,
+.publicJobsFilterHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.publicJobsHeading {
+    margin-bottom: 24px;
+}
+
+.publicJobsHeading h2 {
+    color: #354d3d;
+    font-size: 23px;
+    margin: 0 0 7px;
+}
+
+.publicJobsHeading p,
+.publicJobsToolbar p {
+    color: #7b867e;
+    font-size: 13px;
+    margin: 0;
+}
+
+.publicJobsHeading > span {
+    background: #e6eee6;
+    color: #45634b;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* SEARCH BAR */
+
+.publicJobsSearch {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #ffffff;
+    border: 1px solid #e1e8e0;
+    padding: 0 17px;
+    min-height: 53px;
+    border-radius: 10px;
+    margin-bottom: 27px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.publicJobsSearch:focus-within {
+    border-color: #819985;
+    box-shadow: 0 0 0 3px rgba(82, 107, 88, 0.08);
+}
+
+.publicJobsSearch svg {
+    color: #738477;
+    flex-shrink: 0;
+}
+
+.publicJobsSearch input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+    color: #354d3d;
+}
+
+.publicJobsSearch input::placeholder {
+    color: #9aa59b;
+}
+
+.publicJobsSearch button,
+.publicJobModalHeader button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #66736a;
+}
+
+/* JOBS LAYOUT */
+
+.publicJobsLayout {
+    display: grid;
+    grid-template-columns: 235px minmax(0, 1fr);
+    gap: 23px;
+    align-items: start;
+}
+
+/* FILTER SIDEBAR */
+
+.publicJobsSidebar {
+    background: #ffffff;
+    border: 1px solid #e7ece7;
+    border-radius: 12px;
+    padding: 20px;
+    position: sticky;
+    top: 85px;
+}
+
+.publicJobsFilterHeader h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-size: 16px;
+    color: #354d3d;
+}
+
+.publicJobsFilterHeader button {
+    border: none;
+    background: none;
+    color: #58765d;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.publicJobsFilterGroup {
+    border-top: 1px solid #edf0ed;
+    margin-top: 19px;
+    padding-top: 17px;
+}
+
+.publicJobsFilterGroup h4 {
+    margin: 0 0 14px;
+    font-size: 13px;
+    color: #354d3d;
+}
+
+.publicJobsFilterGroup label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 13px 0;
+    font-size: 12px;
+    color: #606d63;
+    cursor: pointer;
+}
+
+.publicJobsFilterGroup input {
+    accent-color: #58765d;
+    cursor: pointer;
+}
+
+.publicJobsFilterGroup p {
+    font-size: 12px;
+    color: #929b94;
+}
+
+/* RESULTS TOOLBAR */
+
+.publicJobsResults {
+    min-width: 0;
+}
+
+.publicJobsToolbar {
+    margin-bottom: 19px;
+}
+
+.publicJobsToolbar h3 {
+    margin: 0 0 6px;
+    font-size: 17px;
+    color: #354d3d;
+}
+
+.publicJobsToolbar p {
+    font-size: 12px;
+}
+
+.publicJobsSort {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    border: 1px solid #e1e7e1;
+    border-radius: 8px;
+    padding: 9px 11px;
+    color: #66736a;
+    font-size: 12px;
+}
+
+.publicJobsSort select {
+    border: none;
+    outline: none;
+    background: white;
+    color: #4d5d50;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* =====================================
+   JOB CARDS - FOUR PER ROW
+===================================== */
+
+.publicJobsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+    align-items: stretch;
+}
+
+.publicJobCard {
+    background: #ffffff;
+    border: 1px solid #e5ebe5;
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    transition: transform 0.22s ease, box-shadow 0.22s ease,
+        border-color 0.22s ease;
+}
+
+.publicJobCard:hover {
+    border-color: #cbd9ca;
+    box-shadow: 0 9px 24px rgba(45, 69, 49, 0.09);
+    transform: translateY(-4px);
+}
+
+.publicJobCardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.publicJobLogo,
+.publicJobModalLogo {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    background: #edf2ed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #58765d;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.publicJobLogo img,
+.publicJobModalLogo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: white;
+}
+
+.publicJobType {
+    background: #edf3ed;
+    color: #527057;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.publicJobCompany {
+    color: #748177;
+    font-size: 11px;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.publicJobCard h3 {
+    margin: 5px 0 14px;
+    font-size: 15px;
+    line-height: 1.45;
+    color: #354d3d;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.publicJobMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #68756b;
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+.publicJobMeta span {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.publicJobMeta svg {
+    color: #718676;
+    flex-shrink: 0;
+    width: 14px;
+    height: 14px;
+}
+
+.publicJobDescription {
+    color: #78837a;
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 14px 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.publicJobSkills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.publicJobSkills span {
+    background: #f0f4f0;
+    color: #5c705f;
+    border-radius: 5px;
+    padding: 5px 7px;
+    font-size: 10px;
+}
+
+.publicJobDetailsButton,
+.publicJobsEmpty button {
+    width: 100%;
+    background: #526b58;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: auto;
+    transition: background 0.2s;
+}
+
+.publicJobDetailsButton:hover,
+.publicJobsEmpty button:hover {
+    background: #354d3d;
+}
+
+/* EMPTY AND ERROR STATES */
+
+.publicJobsMessage,
+.publicJobsEmpty {
+    background: white;
+    border: 1px solid #e5ebe5;
+    border-radius: 11px;
+    padding: 45px 20px;
+    text-align: center;
+    color: #68756b;
+    font-size: 13px;
+}
+
+.publicJobsEmpty h3 {
+    color: #354d3d;
+    font-size: 18px;
+}
+
+.publicJobsEmpty button {
+    max-width: 180px;
+    margin-top: 15px;
+}
+
+/* =====================================
+   JOB DETAILS MODAL
+===================================== */
+
+.publicJobOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(20, 30, 22, 0.58);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    backdrop-filter: blur(3px);
+}
+
+.publicJobModal {
+    width: 100%;
+    max-width: 780px;
+    max-height: 90vh;
+    background: white;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.17);
+}
+
+.publicJobModalHeader {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 18px 23px;
+    border-bottom: 1px solid #e9eee9;
+}
+
+.publicJobModalHeader > div:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.publicJobModalHeader small {
+    color: #859087;
+}
+
+.publicJobModalHeader button {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.publicJobModalBody {
+    overflow-y: auto;
+    padding: 25px;
+}
+
+.publicJobModalBody > h2 {
+    margin: 8px 0 23px;
+    color: #354d3d;
+}
+
+.publicJobInfoGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    background: #f5f8f5;
+    padding: 18px;
+    border-radius: 9px;
+}
+
+.publicJobInfoGrid > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.publicJobInfoGrid svg {
+    color: #607b65;
+    width: 19px;
+    flex-shrink: 0;
+}
+
+.publicJobInfoGrid span {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.publicJobInfoGrid small {
+    color: #859087;
+}
+
+.publicJobInfoGrid strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.publicJobDetailSection {
+    margin-top: 25px;
+}
+
+.publicJobDetailSection h3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #405b45;
+    font-size: 16px;
+}
+
+.publicJobDetailSection p,
+.publicJobDetailSection li {
+    color: #68756b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.publicJobModalFooter {
+    border-top: 1px solid #e9eee9;
+    padding: 16px 23px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.publicJobApplyButton {
+    background: #526b58;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 30px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.publicJobApplyButton:hover {
+    background: #354d3d;
+}
+
+.publicJobApplyButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+/* Smaller desktops and laptops */
+@media (max-width: 1250px) {
+    .publicJobsGrid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .publicJobsLayout {
+        grid-template-columns: 220px minmax(0, 1fr);
+    }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+    .publicJobsLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .publicJobsSidebar {
+        position: static;
+    }
+
+    .publicJobsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .publicJobInfoGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .publicJobsHero {
+        padding: 38px 6%;
+    }
+
+    .publicJobsHero h1 {
+        font-size: 29px;
+    }
+
+    .publicJobsHero > svg {
+        display: none;
+    }
+
+    .publicJobsContent {
+        width: 90%;
+        padding: 30px 0 55px;
+    }
+
+    .publicJobsGrid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .publicJobsHeading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .publicJobsToolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .publicJobsSort {
+        width: 100%;
+    }
+
+    .publicJobsSort select {
+        flex: 1;
+    }
+
+    .publicJobInfoGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .publicJobModalBody {
+        padding: 18px;
+    }
+
+    .publicJobModalFooter {
+        padding: 14px;
+    }
+
+    .publicJobApplyButton {
+        width: 100%;
+    }
+}
